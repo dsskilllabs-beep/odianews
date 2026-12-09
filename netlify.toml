@@ -1,0 +1,15 @@
+[build]
+  publish = "."
+
+# Keep the old preview link working
+[[redirects]]
+  from = "/odia-news-preview.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/odia-news-preview"
+  to = "/"
+  status = 301
+  force = true
